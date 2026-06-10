@@ -1,0 +1,78 @@
+:root{
+    --vermelho: #c4170c;
+    --preto: black;
+    --branco: #ffffff;
+}
+
+html, body{
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    height: 100%;
+}
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    background-color: var(--vermelho);
+    font-size: 14pt;
+    font-weight: bold;
+    color: var(--branco);
+    padding: 15px;
+    text-transform: uppercase;
+    padding-left: 80px;
+    padding-right: 80px;
+    align-items: center;
+    justify-content: center;
+}
+
+#corpo{
+    display: flex;
+    flex-direction: row;
+    flex: 1; 
+}
+
+nav{
+    border: var(--preto) 2px solid;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    flex: 1;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    flex: 9;
+    margin-top: 20px ;
+    align-items: center;
+}
+
+footer {
+  width: 100%;
+  background-color: var(--vermelho);
+  color: var(--branco);
+}
+
+.imgs {
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+table, tr, td {
+    border: var(--preto) 1px solid;
+    max-width: 100px;
+    max-height: 10px;
+}
+
+span{
+    font-size: 20px; 
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 30px;
+}
